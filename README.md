@@ -220,3 +220,7 @@ MIT
 **Made with Claude Code + python-pptx + Matplotlib + Gemini**
 
 **Built by [@PHY041](https://github.com/PHY041) — feedback welcome!**
+
+---
+
+Built by Haoyang Pang, founder of [Canlah AI](https://canlah.ai/?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-academic-ppt).
